@@ -311,3 +311,41 @@
   addEventListener('load', () => ScrollTrigger.refresh());
   onScroll(scrollY);
 })();
+
+/* Artistas: flechita que abre la pestaña con la descripción */
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('.art__more');
+  if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const card = b.closest('.art');
+  const open = !card.classList.contains('is-open');
+  card.classList.toggle('is-open', open);
+  b.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+
+/* Reseña: estrellas + casa → abre "Escribir reseña" de Google de esa casa */
+(() => {
+  const box = document.getElementById('resena'); if (!box) return;
+  const PLACE = { vilanova: 'ChIJ_Z-55_qGoxIRD1GznLaJ2F0', sitges: 'ChIJvTJkXfqBoxIRwNhQVIy_O0o' };
+  const stars = [...box.querySelectorAll('.review__stars button')];
+  const sedes = [...box.querySelectorAll('.review__sede button')];
+  const go = document.getElementById('reviewGo');
+  let val = 5, sede = 'sitges';
+  const paint = (n) => stars.forEach((s, i) => s.classList.toggle('is-lit', i < n));
+  const sync = () => {
+    paint(val);
+    stars.forEach((s) => s.setAttribute('aria-checked', String(+s.dataset.v === val)));
+    sedes.forEach((b) => { const on = b.dataset.sede === sede; b.classList.toggle('is-on', on); b.setAttribute('aria-checked', String(on)); });
+    go.href = 'https://search.google.com/local/writereview?placeid=' + PLACE[sede];
+  };
+  stars.forEach((s) => {
+    s.addEventListener('click', () => { val = +s.dataset.v; sync(); });
+    s.addEventListener('mouseenter', () => paint(+s.dataset.v));
+  });
+  box.querySelector('.review__stars').addEventListener('mouseleave', () => paint(val));
+  sedes.forEach((b) => b.addEventListener('click', () => { sede = b.dataset.sede; sync(); }));
+  document.querySelectorAll('[data-review]').forEach((a) => a.addEventListener('click', (e) => {
+    sede = a.dataset.review; sync();
+  }));
+  sync();
+})();

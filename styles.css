@@ -133,8 +133,8 @@ html:not(.js) .loader { display: none; }
 .hero__title { position: relative; z-index: 2; margin: 0; font-family: var(--f-display); font-weight: 400; line-height: .8; text-transform: uppercase; }
 .hero__line { display: block; overflow: hidden; }
 .hero__line:first-child { font-size: clamp(40px, 6.4vw, 110px); letter-spacing: .01em; padding-left: .04em; color: var(--blue-2); }
-.hero__line--big { font-size: min(calc((100vw - 2 * var(--pad)) / 3.1), 520px); letter-spacing: -.012em; margin-left: -.03em; padding-bottom: .02em; }
-.hero__bottom { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 14px 0 92px; border-top: 1px solid rgba(255,255,255,.22); }
+.hero__line--big { font-size: min(calc((100vw - 2 * var(--pad)) / 3.1), 520px); letter-spacing: -.012em; margin-left: -.03em; padding: .04em .06em .12em 0; margin-bottom: -.1em; }
+.hero__bottom { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 18px 0 92px; }
 .hero__claim { margin: 0; font-size: clamp(22px, 2.6vw, 38px); font-weight: 500; letter-spacing: -.02em; line-height: 1.1; }
 .hero__claim em { font-size: 1.15em; }
 .hero__ctas { display: flex; gap: 12px; flex-wrap: wrap; justify-content: flex-end; }
@@ -232,7 +232,7 @@ html:not(.js) .loader { display: none; }
 .art:hover img { transform: scale(1.05); filter: none; }
 .artistas__names { margin-top: 0; padding-top: 20px; white-space: nowrap; font-family: var(--f-display); font-size: clamp(80px, 15vw, 260px); line-height: .8; color: var(--ink); letter-spacing: -.01em; opacity: .95; transform: translateY(14%); }
 .artistas__names span { display: inline-block; animation: marquee 40s linear infinite; }
-.artistas__names span::after { content: "ANUEL · JC REYES · CHIMBALA · DALVIN · AMENAZZY · PARAMBA · DJ PATIO · DJ ADONIS · MESSIAH · VILLANO ANTILLANO · DONATY · "; }
+.artistas__names span::after { content: "ANUEL · JC REYES · CHIMBALA · DALVIN · AMENAZZY · PARAMBA · DJ PATIO · DJ ADONIS · MESSIAH · VILLANO ANTILLANO · DONATY · EL SÚPER NUEVO · "; }
 
 /* ---------- servicios ---------- */
 .servicios { background: var(--paper); color: var(--ink); padding: clamp(100px, 13vw, 190px) 0 clamp(90px, 11vw, 160px); position: relative; }
@@ -499,10 +499,10 @@ html.anim .fade-up { opacity: 0; transform: translateY(30px); }
 .svc-more button { width: 100%; height: 50px; border-radius: 999px; border: 1px solid var(--ink); font-weight: 700; font-size: 15px; color: var(--ink); }
 .svc.is-more { display: none; }
 .bk-svc.is-wa .p.wa { color: #3ddc84; font-family: var(--f-mono); font-size: 12px; letter-spacing: .06em; }
-.wa-float { position: fixed; right: 24px; bottom: 24px; z-index: 96; height: 58px; min-width: 58px; border-radius: 999px; background: var(--blue); color: #fff; border: 2px solid rgba(255,255,255,.35); display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 16px; box-shadow: 0 10px 30px rgba(31,75,255,.45); font-weight: 700; font-size: 15px; transition: transform .4s var(--ease), box-shadow .4s; }
+.wa-float { position: fixed; right: 24px; bottom: 24px; z-index: 96; height: 58px; min-width: 58px; border-radius: 999px; background: var(--blue); color: #fff; border: 2px solid rgba(255,255,255,.35); display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 16px; box-shadow: none; font-weight: 700; font-size: 15px; transition: transform .4s var(--ease), box-shadow .4s; }
 .wa-float svg { width: 28px; height: 28px; flex: none; }
 .wa-float span { display: none; }
-.wa-float:hover { transform: translateY(-3px); background: var(--blue-2); box-shadow: 0 14px 36px rgba(31,75,255,.6); }
+.wa-float:hover { transform: translateY(-3px); background: var(--blue-2); box-shadow: none; }
 @media (min-width: 901px) { .wa-float:hover span { display: inline; } }
 
 /* ==========================================================================
@@ -611,7 +611,7 @@ html.anim .fade-up { opacity: 0; transform: translateY(30px); }
   .footer__word { margin: 40px 0 16px; }
 
   /* barra de reserva + WhatsApp */
-  .mbook { display: flex; position: fixed; z-index: 95; left: 16px; right: 86px; bottom: calc(14px + env(safe-area-inset-bottom)); height: 58px; border-radius: 999px; background: var(--blue); color: #fff; align-items: center; justify-content: space-between; padding: 0 10px 0 24px; font-weight: 700; font-size: 16px; box-shadow: 0 12px 40px rgba(31,75,255,.45); transform: translateY(140%); transition: transform .6s var(--ease); }
+  .mbook { display: flex; position: fixed; z-index: 95; left: 16px; right: 86px; bottom: calc(14px + env(safe-area-inset-bottom)); height: 58px; border-radius: 999px; background: var(--blue); color: #fff; align-items: center; justify-content: space-between; padding: 0 10px 0 24px; font-weight: 700; font-size: 16px; box-shadow: none; transform: translateY(140%); transition: transform .6s var(--ease); }
   .mbook svg { width: 40px; height: 40px; padding: 11px; border-radius: 50%; background: rgba(255,255,255,.18); }
   .mbook.is-on { transform: none; }
   .wa-float { right: 16px; bottom: calc(14px + env(safe-area-inset-bottom)); width: 58px; padding: 0; }
@@ -646,4 +646,39 @@ html.anim .fade-up { opacity: 0; transform: translateY(30px); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* ---------- artistas: pestaña con la descripción ---------- */
+.art figcaption { padding-right: 64px; }
+.art__more { position: absolute; right: 14px; bottom: 14px; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); color: #fff; cursor: pointer; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: background .3s, transform .5s var(--ease); z-index: 4; }
+.art__more svg { width: 18px; height: 18px; transition: transform .5s var(--ease); }
+.art__more:hover { background: var(--blue); border-color: var(--blue); }
+.art__bio { margin: 0; max-height: 0; opacity: 0; overflow: hidden; font-size: 15px; line-height: 1.35; color: #fff; font-weight: 500; transition: max-height .55s var(--ease), opacity .4s, margin .55s var(--ease); }
+.art.is-open figcaption { transform: none; background: linear-gradient(180deg, rgba(10,11,15,0), rgba(10,11,15,.82) 30%, rgba(10,11,15,.95)); padding-top: 70px; }
+.art.is-open .art__bio { max-height: 140px; opacity: 1; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.22); }
+.art.is-open .art__more { background: var(--blue); border-color: var(--blue); }
+.art.is-open .art__more svg { transform: rotate(180deg); }
+.art.is-open .art__stamp { opacity: 0; }
+.art__stamp { transition: opacity .4s; }
+
+/* ---------- reseña en Google ---------- */
+.review { margin-top: clamp(48px, 6vw, 90px); padding: clamp(22px, 3vw, 40px); border-radius: 24px; background: var(--ink-2); border: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto auto auto; gap: 18px 28px; align-items: center; }
+.review__kicker { margin: 0 0 6px; font-family: var(--f-mono); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--blue-2); }
+.review__title { margin: 0; font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(38px, 4.4vw, 64px); line-height: .9; }
+.review__title em { text-transform: none; color: var(--blue-2); font-size: 1.05em; }
+.review__stars { display: flex; gap: 4px; }
+.review__stars button { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; color: rgba(255,255,255,.22); transition: color .2s, transform .25s var(--ease); }
+.review__stars button svg { width: 34px; height: 34px; fill: currentColor; }
+.review__stars button.is-lit { color: #ffc93c; }
+.review__stars button:active { transform: scale(.85); }
+.review__sede { display: flex; padding: 4px; border-radius: 999px; background: rgba(255,255,255,.06); border: 1px solid var(--line); }
+.review__sede button { border: 0; background: none; color: rgba(255,255,255,.7); font: 600 14px var(--f-body); padding: 10px 16px; border-radius: 999px; cursor: pointer; transition: background .25s, color .25s; }
+.review__sede button.is-on { background: #fff; color: var(--ink); }
+.review__go { gap: 10px; white-space: nowrap; }
+.review__g { width: 20px; height: 20px; flex: none; }
+.review__note { grid-column: 1 / -1; margin: 0; font-size: 13px; color: rgba(255,255,255,.55); }
+.rating__link { color: var(--blue-2); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 980px) {
+  .review { grid-template-columns: 1fr; justify-items: start; }
+  .review__go { width: 100%; justify-content: center; }
 }

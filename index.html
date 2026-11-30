@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Allura&family=Anton&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/poster-hero.webp">
-<link rel="stylesheet" href="styles.css?v=20261125j">
+<link rel="stylesheet" href="styles.css?v=20261130a">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -129,6 +129,20 @@
       <li class="fade-up"><b>6<small>/7</small></b><span>días abiertos · 10–20h</span></li>
     </ul>
   </div>
+  <div class="review fade-up" id="resena">
+    <div class="review__head">
+      <p class="review__kicker">¿Ya te cortaste con nosotros?</p>
+      <h3 class="review__title">Déjanos tu <em>reseña</em></h3>
+    </div>
+    <div class="review__stars" role="radiogroup" aria-label="Tu valoración">
+      <button type="button" role="radio" aria-checked="false" aria-label="1 estrella" data-v="1"><svg><use href="#star"/></svg></button><button type="button" role="radio" aria-checked="false" aria-label="2 estrellas" data-v="2"><svg><use href="#star"/></svg></button><button type="button" role="radio" aria-checked="false" aria-label="3 estrellas" data-v="3"><svg><use href="#star"/></svg></button><button type="button" role="radio" aria-checked="false" aria-label="4 estrellas" data-v="4"><svg><use href="#star"/></svg></button><button type="button" role="radio" aria-checked="true" aria-label="5 estrellas" data-v="5" class="is-on"><svg><use href="#star"/></svg></button>
+    </div>
+    <div class="review__sede" role="radiogroup" aria-label="¿En qué casa?">
+      <button type="button" role="radio" aria-checked="false" data-sede="vilanova">Vilanova</button><button type="button" role="radio" aria-checked="true" data-sede="sitges" class="is-on">Sitges</button>
+    </div>
+    <a class="btn btn--blue review__go" id="reviewGo" href="https://search.google.com/local/writereview?placeid=ChIJvTJkXfqBoxIRwNhQVIy_O0o" target="_blank" rel="noopener"><svg class="review__g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z"/><path fill="#fff" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0 0 12 22z" opacity=".85"/><path fill="#fff" d="M6.4 14c-.2-.6-.3-1.3-.3-2s.1-1.4.3-2V7.4H3.1a10 10 0 0 0 0 9.2L6.4 14z" opacity=".7"/><path fill="#fff" d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 0 0 3.1 7.4L6.4 10c.8-2.3 3-4.1 5.6-4.1z" opacity=".55"/></svg><span>Escribir reseña en Google</span></a>
+    <p class="review__note">Te llevamos a Google: marca tus estrellas, escribe tu reseña y listo. ¡Gracias por apoyar a la casa! 💈</p>
+  </div>
 </section>
 
 <!-- ============ LAS CASAS ============ -->
@@ -151,7 +165,7 @@
         <ul class="casa__tags"><li>Fades</li><li>Barba</li><li>Trenzas</li><li>Facial</li><li>A domicilio</li></ul>
         <div class="casa__info">
           <p>Carrer de Joan Maragall, 27<br>08800 Vilanova i la Geltrú</p>
-          <p><a href="tel:+34931971532">931 97 15 32</a><br>Lun–Sáb · 10:00–20:00</p>
+          <p><a href="tel:+34931971532">931 97 15 32</a> · <a class="rating__link" href="#resena" data-review="vilanova">Deja tu reseña</a><br>Lun–Sáb · 10:00–20:00</p>
         </div>
         <div class="casa__ctas">
           <button class="btn btn--blue" data-book="vilanova">Reservar en Vilanova</button>
@@ -163,7 +177,7 @@
 
     <article class="casa" data-sede="sitges" data-cursor="Ver">
       <div class="casa__media">
-        <img src="img/stg-mclaren.webp" alt="McLaren morado frente a La Chicago 2.0 en Sitges" loading="lazy">
+        <img src="img/stg-moto.webp" alt="Moto azul frente a La Chicago 2.0 en Sitges" loading="lazy">
         <video data-src="video/sitges.mp4" muted playsinline loop preload="none"></video>
       </div>
       <div class="casa__body">
@@ -173,7 +187,7 @@
         <ul class="casa__tags"><li>Peluquería mujer</li><li>Balayage</li><li>Keratina</li><li>Trenzas</li><li>Novias</li></ul>
         <div class="casa__info">
           <p>Carrer de Sant Josep, 36<br>08870 Sitges</p>
-          <p><a href="tel:+34932662125">932 66 21 25</a> · <span class="rating"><svg><use href="#star"/></svg> 4,9</span><br>Lun–Sáb · 10:00–20:00</p>
+          <p><a href="tel:+34932662125">932 66 21 25</a> · <span class="rating"><svg><use href="#star"/></svg> 4,9</span> · <a class="rating__link" href="#resena" data-review="sitges">Deja tu reseña</a><br>Lun–Sáb · 10:00–20:00</p>
         </div>
         <div class="casa__ctas">
           <button class="btn btn--blue" data-book="sitges">Reservar en Sitges</button>
@@ -194,24 +208,25 @@
       <p class="artistas__sub">La barbería de referencia de la música urbana cuando pasa por Cataluña. Mismo trato, misma cuchilla.</p>
     </div>
     <div class="artistas__track" id="artTrack">
-      <figure class="art art--shot"><img src="img/a-anuel.webp" alt="Anuel AA con Charls Albert"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>Anuel</strong><em>en la Casa</em></span></div><figcaption><b>Anuel AA</b><span>El rey del trap</span></figcaption></figure>
-      <figure class="art art--shot"><img src="img/a-jcreyes.webp" alt="JC Reyes con Charls Albert"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>JC Reyes</strong><em>en la Casa</em></span></div><figcaption><b>JC Reyes</b><span>Humildad récord</span></figcaption></figure>
-      <figure class="art art--shot" style="--pos:100%"><img src="img/a-chimbala.webp" alt="Chimbala en La Chicago"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>Chimbala</strong><em>en la Casa</em></span></div><figcaption><b>Chimbala</b><span>Cliente frecuente de la casa</span></figcaption></figure>
-      <figure class="art art--shot"><img src="img/a-dalvin.webp" alt="Dalvin La Melodía en La Chicago"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>Dalvin</strong><em>en la Casa</em></span></div><figcaption><b>Dalvin La Melodía</b><span>Estilismo oficial de su gira 2026</span></figcaption></figure>
-      <figure class="art art--poster"><img src="img/p-amenazzy.webp" alt="Amenazzy con el equipo de La Chicago 2.0"><figcaption><b>Amenazzy</b><span>Team sangriento 🇩🇴</span></figcaption></figure>
-      <figure class="art art--poster"><img src="img/p-paramba.webp" alt="Paramba en La Chicago"><figcaption><b>Paramba</b><span>In the house</span></figcaption></figure>
-      <figure class="art art--shot"><img src="img/a-djpatio.webp" alt="DJ Patio en La Chicago"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>DJ Patio</strong><em>en la Casa</em></span></div><figcaption><b>DJ Patio</b><span>En la casa</span></figcaption></figure>
-      <figure class="art art--shot"><img src="img/a-adonis.webp" alt="DJ Adonis en La Chicago 2.0"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>DJ Adonis</strong><em>en la Casa</em></span></div><figcaption><b>DJ Adonis</b><span>Fresh cut</span></figcaption></figure>
-      <figure class="art art--shot"><img src="img/a-messiah.webp" alt="Messiah con Charls Albert"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>Messiah</strong><em>en la Casa</em></span></div><figcaption><b>Messiah</b><span>De visita en La Chicago</span></figcaption></figure>
-      <figure class="art art--shot" style="--pos:100%;--fs:.56"><img src="img/a-villano.webp" alt="Villano Antillano con Charls Albert"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>Villano Antillano</strong><em>en la Casa</em></span></div><figcaption><b>Villano Antillano</b><span>Estilo La Chicago</span></figcaption></figure>
-      <figure class="art art--shot"><img src="img/a-donaty.webp" alt="Donaty con el equipo de La Chicago"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>Donaty</strong><em>en la Casa</em></span></div><figcaption><b>Donaty</b><span>Fresh en la casa</span></figcaption></figure>
+      <figure class="art art--shot"><img src="img/a-anuel.webp" alt="Anuel AA con Charls Albert"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>Anuel</strong><em>en la Casa</em></span></div><figcaption><b>Anuel AA</b><span>El rey del trap</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre Anuel AA"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Uno de los nombres más grandes del trap latino.</p></figcaption></figure>
+      <figure class="art art--shot"><img src="img/a-jcreyes.webp" alt="JC Reyes con Charls Albert"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>JC Reyes</strong><em>en la Casa</em></span></div><figcaption><b>JC Reyes</b><span>Humildad récord</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre JC Reyes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">El referente del nuevo sonido urbano español.</p></figcaption></figure>
+      <figure class="art art--shot" style="--pos:100%"><img src="img/a-chimbala.webp" alt="Chimbala en La Chicago"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>Chimbala</strong><em>en la Casa</em></span></div><figcaption><b>Chimbala</b><span>Cliente frecuente de la casa</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre Chimbala"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Uno de los reyes del dembow dominicano.</p></figcaption></figure>
+      <figure class="art art--shot"><img src="img/a-dalvin.webp" alt="Dalvin La Melodía en La Chicago"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>Dalvin</strong><em>en la Casa</em></span></div><figcaption><b>Dalvin La Melodía</b><span>Estilismo oficial de su gira 2026</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre Dalvin La Melodía"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">La voz romántica del movimiento urbano.</p></figcaption></figure>
+      <figure class="art art--poster"><img src="img/p-amenazzy.webp" alt="Amenazzy con el equipo de La Chicago 2.0"><figcaption><b>Amenazzy</b><span>Team sangriento 🇩🇴</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre Amenazzy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Una de las grandes voces del trap dominicano.</p></figcaption></figure>
+      <figure class="art art--poster"><img src="img/p-paramba.webp" alt="Paramba en La Chicago"><figcaption><b>Paramba</b><span>In the house</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre Paramba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Energía y sabor del dembow dominicano.</p></figcaption></figure>
+      <figure class="art art--shot"><img src="img/a-djpatio.webp" alt="DJ Patio en La Chicago"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>DJ Patio</strong><em>en la Casa</em></span></div><figcaption><b>DJ Patio</b><span>En la casa</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre DJ Patio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">El ritmo y la esencia de la calle.</p></figcaption></figure>
+      <figure class="art art--shot"><img src="img/a-adonis.webp" alt="DJ Adonis en La Chicago 2.0"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>DJ Adonis</strong><em>en la Casa</em></span></div><figcaption><b>DJ Adonis</b><span>Fresh cut</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre DJ Adonis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Uno de los DJs referentes del movimiento urbano.</p></figcaption></figure>
+      <figure class="art art--shot"><img src="img/a-messiah.webp" alt="Messiah con Charls Albert"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>Messiah</strong><em>en la Casa</em></span></div><figcaption><b>Messiah</b><span>De visita en La Chicago</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre Messiah"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Una de las voces del trap latino.</p></figcaption></figure>
+      <figure class="art art--shot" style="--pos:100%;--fs:.56"><img src="img/a-villano.webp" alt="Villano Antillano con Charls Albert"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>Villano Antillano</strong><em>en la Casa</em></span></div><figcaption><b>Villano Antillano</b><span>Estilo La Chicago</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre Villano Antillano"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Una de las voces más potentes del rap latino.</p></figcaption></figure>
+      <figure class="art art--shot"><img src="img/a-donaty.webp" alt="Donaty con el equipo de La Chicago"><div class="art__stamp" aria-hidden="true"><span class="art__word"><strong>Donaty</strong><em>en la Casa</em></span></div><figcaption><b>Donaty</b><span>Fresh en la casa</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre Donaty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Una de las nuevas figuras del dembow dominicano.</p></figcaption></figure>
+      <figure class="art art--shot" style="--fs:.64"><img src="img/a-supernuevo.webp" alt="El Súper Nuevo con Charls Albert en La Chicago"><div class="art__stamp art__stamp--y" aria-hidden="true"><span class="art__word"><strong>Súper Nuevo</strong><em>en la Casa</em></span></div><figcaption><b>El Súper Nuevo</b><span>🇩🇴 De visita en La Chicago</span><button class="art__more" type="button" aria-expanded="false" aria-label="Ver más sobre El Súper Nuevo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button><p class="art__bio">Una de las figuras emergentes del dembow dominicano.</p></figcaption></figure>
       <div class="art art--video">
         <video data-src="video/dalvin.mp4" poster="img/poster-dalvin.webp" muted playsinline loop preload="none"></video>
         <blockquote>“Gracias, Dalvin y su staff, por confiar en nuestro trabajo y dejar que seamos la barbería encargada de su estilismo en su gira 2026.”</blockquote>
       </div>
     </div>
   </div>
-  <div class="artistas__names" aria-hidden="true"><span>ANUEL · JC REYES · CHIMBALA · DALVIN · AMENAZZY · PARAMBA · DJ PATIO · DJ ADONIS · MESSIAH · VILLANO ANTILLANO · DONATY ·&nbsp;</span></div>
+  <div class="artistas__names" aria-hidden="true"><span>ANUEL · JC REYES · CHIMBALA · DALVIN · AMENAZZY · PARAMBA · DJ PATIO · DJ ADONIS · MESSIAH · VILLANO ANTILLANO · DONATY · EL SÚPER NUEVO ·&nbsp;</span></div>
 </section>
 
 <!-- ============ SERVICIOS ============ -->
@@ -387,11 +402,11 @@
   </div>
 </div>
 
-<script src="config.js?v=20261125j"></script>
+<script src="config.js?v=20261130a"></script>
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
 <script src="vendor/lenis.min.js" defer></script>
-<script src="booking.js?v=20261125j" defer></script>
-<script src="main.js?v=20261125j" defer></script>
+<script src="booking.js?v=20261130a" defer></script>
+<script src="main.js?v=20261130a" defer></script>
 </body>
 </html>
